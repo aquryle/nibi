@@ -1,0 +1,21 @@
+{
+  "name": "nibi",
+  "displayName": "nibi",
+  "description": "nibi",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Nibi",
+        "uiTheme": "vs",
+        "path": "./themes/Nibi-color-theme.json"
+      }
+    ]
+  }
+}
